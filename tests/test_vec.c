@@ -23,12 +23,12 @@ static int g_failed = 0;
 
 /* ---- Instantiate vec types used in tests --------------------------------- */
 
-VEC_DEFINE(int,      IntVec)
-VEC_DEFINE(float,    FloatVec)
-VEC_DEFINE(uint8_t,  ByteVec)
+FDN_VEC_DEFINE(int,      IntVec)
+FDN_VEC_DEFINE(float,    FloatVec)
+FDN_VEC_DEFINE(uint8_t,  ByteVec)
 
 typedef struct { int x, y; } Point;
-VEC_DEFINE(Point, PointVec)
+FDN_VEC_DEFINE(Point, PointVec)
 
 /* ---- Tests --------------------------------------------------------------- */
 

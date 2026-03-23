@@ -5,7 +5,7 @@
 #include <stdbool.h>
 
 /*
- * VEC_DEFINE(T, Name)
+ * FDN_VEC_DEFINE(T, Name)
  *
  * Generates a typed dynamic array and its associated functions.
  * All functions are static inline — include this header wherever you need it;
@@ -13,7 +13,7 @@
  *
  * Example:
  *
- *   VEC_DEFINE(int, IntVec)
+ *   FDN_VEC_DEFINE(int, IntVec)
  *
  *   IntVec v;
  *   IntVec_init(&v);
@@ -24,10 +24,10 @@
  *
  * Pointer types work too:
  *
- *   VEC_DEFINE(MyStruct *, MyPtrVec)
+ *   FDN_VEC_DEFINE(MyStruct *, MyPtrVec)
  */
 
-#define VEC_DEFINE(T, Name)                                                     \
+#define FDN_VEC_DEFINE(T, Name)                                                 \
                                                                                 \
 typedef struct {                                                                 \
     T      *data;                                                                \
